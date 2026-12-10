@@ -9,5 +9,5 @@ Hyperparameters for the classifiers were determined by GridSearchCV from the sci
 Cross-validated performance was estimated by repeated stratified five-fold cross-validation (30 repeats)
 Out-of-fold predicted probabilities were averaged across repeats and a single AUC computed over all samples. 
 95% confidence intervals were obtained by stratified bootstrap resampling of the out-of-fold predictions (3000 iterations). 
-Significance against chance was assessed by a label-permutation test (200 permutations, 30 repeats).
+Significance against chance was assessed by a label-permutation test (500 permutations, 30 repeats).
 Permutation p = (1+ #{AUCperm ≥ AUCobs})/(nperm +1). Performances of the classifiers were evaluated with the area under the ROC curves.
