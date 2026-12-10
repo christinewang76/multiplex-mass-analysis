@@ -3,6 +3,7 @@ The intended results are to classify between healthy and lung cancer cohorts by 
 This code is used to analyze Fig. 5h and Fig. S18 in the manuscript. 
 
 Machine learning classification were performed on datasets consisting of paired features and labels (Eml4-Alk or healthy). 
+The vABN signals were already standardized within each cohort prior to analysis.
 vABN signatures were classified using gradient boosting classifiers. 
 Hyperparameters for the classifiers were determined by GridSearchCV from the scikit-learn package on the full dataset. 
 Cross-validated performance was estimated by repeated stratified five-fold cross-validation (30 repeats)
